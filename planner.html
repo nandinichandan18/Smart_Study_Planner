@@ -1,0 +1,50 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/planner.css">
+    <link rel="stylesheet" href="/css/global.css">
+    <title>Study Planner</title>
+</head>
+<body>
+      <nav class="navbar">
+        <div class="logo">SmartStudy</div>
+        <ul class="nav-links">
+            <li><a href="/html/dashboard.html">Dashboard</a></li>
+            <li><a href="/html/planner.html">Planner</a></li>
+            <li><a href="/html/index.html" onclick="localStorage().clear">Logout</a></li>
+        </ul>
+        <div class="menu-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </nav>
+    <main class="planner-container">
+        <div class="glass-card">
+    <h1>Task Manager</h1>
+
+    <div class="input-group">
+        <input type="text" id="taskInput" placeholder="What are you studying?">
+        <button id="addTaskBtn">Add Task</button>
+    </div>
+
+    <div id="taskList"></div>
+</div>
+        
+        <div class="glass-card timer-section">
+            <h2 id="timerDisplay">25:00</h2>
+            <button id="startTimerBtn">Start Focus</button>
+        </div>
+    </main>
+    <footer class="site-footer">
+        <p>&copy; 2026 Smart Study Planner | Optimized Peak Productivity.</p>
+        <div class="footer-links">
+            <a href="/html/dashboard.html" style="color:white; margin: 0 10px;">Dashboard</a>
+            <a href="/html/planner.html" style="color:white; margin: 0 10px;">Planner</a>
+        </div>
+    </footer>
+    <script src="/js/planner.js"></script>
+    <script src="/js/navbar.js"></script>
+</body>
+</html>
